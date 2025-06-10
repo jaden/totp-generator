@@ -106,7 +106,7 @@ const displayToken = computed(() => {
   user-select: all;
   flex: 1;
   text-align: center;
-  font-feature-settings: 'tnum\' 1, 'zero\' 1;
+  font-feature-settings: 'tnum' 1, 'zero' 1;
 }
 
 .token-value.placeholder {
