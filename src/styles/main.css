@@ -36,23 +36,23 @@
   --font-family-mono: 'JetBrains Mono', 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', 'Consolas', monospace;
 }
 
-/* Dark theme colors - Black accent */
+/* Dark theme colors - Black theme */
 [data-theme="dark"] {
   --primary: #000000;
   --primary-light: #1f2937;
   --primary-dark: #000000;
   --primary-alpha: rgba(0, 0, 0, 0.1);
   
-  --surface: #1e293b;
-  --surface-hover: #334155;
-  --background: #0f172a;
+  --surface: #1a1a1a;
+  --surface-hover: #2a2a2a;
+  --background: #000000;
   
-  --text-primary: #f1f5f9;
-  --text-secondary: #cbd5e1;
-  --text-tertiary: #64748b;
+  --text-primary: #ffffff;
+  --text-secondary: #d1d5db;
+  --text-tertiary: #9ca3af;
   
-  --border: #334155;
-  --border-hover: #475569;
+  --border: #374151;
+  --border-hover: #4b5563;
   
   --success-bg: #064e3b;
   --success-text: #6ee7b7;
@@ -62,7 +62,7 @@
   --error-text: #fca5a5;
   --error-border: #dc2626;
   
-  --progress-bg: #334155;
+  --progress-bg: #374151;
   
   --shadow-small: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
   --shadow-medium: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
