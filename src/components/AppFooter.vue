@@ -34,7 +34,7 @@
 .footer {
   background: var(--surface);
   border-top: 1px solid var(--border);
-  padding: 2rem 0;
+  padding: 2.5rem 0;
   margin-top: auto;
 }
 
@@ -50,14 +50,19 @@
 
 .footer-text {
   color: var(--text-secondary);
-  margin: 0 0 0.5rem 0;
+  margin: 0 0 0.75rem 0;
   font-size: 0.9rem;
+  font-weight: 400;
+  font-family: var(--font-family-base);
 }
 
 .footer-disclaimer {
   color: var(--text-tertiary);
   margin: 0;
   font-size: 0.8rem;
+  font-weight: 400;
+  font-family: var(--font-family-base);
+  line-height: 1.5;
 }
 
 .footer-link {

@@ -4,7 +4,7 @@
       class="token-container"
       :class="{ 'invalid': !isValid }"
     >
-      <div class="token-value" :class="{ 'placeholder': !isValid }">
+      <div class="token-value mono" :class="{ 'placeholder': !isValid }">
         {{ displayToken }}
       </div>
       <button
@@ -59,18 +59,37 @@ const displayToken = computed(() => {
 .token-container {
   background: var(--surface);
   border: 2px solid var(--border);
-  border-radius: 12px;
-  padding: 2rem;
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
   transition: all 0.3s ease;
   box-shadow: var(--shadow-medium);
+  position: relative;
+  overflow: hidden;
+}
+
+.token-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--primary), var(--primary-light));
+  opacity: 0;
+  transition: opacity 0.3s ease;
 }
 
 .token-container:hover:not(.invalid) {
   border-color: var(--primary);
   box-shadow: var(--shadow-large);
+  transform: translateY(-2px);
+}
+
+.token-container:hover:not(.invalid)::before {
+  opacity: 1;
 }
 
 .token-container.invalid {
@@ -79,14 +98,15 @@ const displayToken = computed(() => {
 }
 
 .token-value {
-  font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', monospace;
-  font-size: 2.5rem;
-  font-weight: 700;
+  font-family: var(--font-family-mono);
+  font-size: 2.75rem;
+  font-weight: 600;
   color: var(--text-primary);
-  letter-spacing: 0.1em;
+  letter-spacing: 0.15em;
   user-select: all;
   flex: 1;
   text-align: center;
+  font-feature-settings: 'tnum' 1, 'zero' 1;
 }
 
 .token-value.placeholder {
@@ -97,16 +117,17 @@ const displayToken = computed(() => {
 .copy-button {
   background: var(--primary);
   border: none;
-  border-radius: 8px;
-  padding: 0.75rem;
+  border-radius: 12px;
+  padding: 0.875rem;
   color: white;
   cursor: pointer;
   transition: all 0.2s ease;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-left: 1rem;
+  margin-left: 1.5rem;
   flex-shrink: 0;
+  font-weight: 500;
 }
 
 .copy-button:hover {
@@ -121,13 +142,13 @@ const displayToken = computed(() => {
 
 @media (max-width: 768px) {
   .token-container {
-    padding: 1.5rem;
+    padding: 2rem 1.5rem;
     flex-direction: column;
-    gap: 1rem;
+    gap: 1.5rem;
   }
   
   .token-value {
-    font-size: 2rem;
+    font-size: 2.25rem;
   }
   
   .copy-button {

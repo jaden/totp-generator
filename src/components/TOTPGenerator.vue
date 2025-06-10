@@ -110,8 +110,8 @@ const handleCopy = async () => {
 
 .form {
   background: var(--surface);
-  padding: 2rem;
-  border-radius: 12px;
+  padding: 2.5rem;
+  border-radius: 16px;
   box-shadow: var(--shadow-medium);
   margin-bottom: 2rem;
   border: 1px solid var(--border);
@@ -120,18 +120,21 @@ const handleCopy = async () => {
 .form-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 1rem;
+  gap: 1.5rem;
 }
 
 .input {
   width: 100%;
-  padding: 0.75rem 1rem;
+  padding: 0.875rem 1.25rem;
   border: 2px solid var(--border);
-  border-radius: 8px;
+  border-radius: 12px;
   background: var(--surface);
   color: var(--text-primary);
   font-size: 1rem;
+  font-family: var(--font-family-base);
+  font-weight: 400;
   transition: all 0.2s ease;
+  line-height: 1.5;
 }
 
 .input:focus {
@@ -142,6 +145,12 @@ const handleCopy = async () => {
 
 .input::placeholder {
   color: var(--text-tertiary);
+  font-weight: 400;
+}
+
+.input[type="number"] {
+  font-family: var(--font-family-mono);
+  font-feature-settings: 'tnum' 1;
 }
 
 .progress-section {
@@ -156,15 +165,18 @@ const handleCopy = async () => {
   display: block;
   color: var(--text-secondary);
   font-size: 0.9rem;
-  margin-bottom: 0.5rem;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+  font-family: var(--font-family-base);
 }
 
 .copy-message {
   text-align: center;
-  padding: 0.75rem;
-  border-radius: 8px;
+  padding: 1rem;
+  border-radius: 12px;
   margin-top: 1rem;
   font-weight: 500;
+  font-family: var(--font-family-base);
   animation: fadeIn 0.3s ease;
 }
 
@@ -187,11 +199,12 @@ const handleCopy = async () => {
 
 @media (max-width: 768px) {
   .form {
-    padding: 1.5rem;
+    padding: 2rem;
   }
   
   .form-row {
     grid-template-columns: 1fr;
+    gap: 0;
   }
 }
 </style>

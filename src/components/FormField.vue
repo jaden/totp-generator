@@ -27,9 +27,10 @@ defineProps<Props>()
   font-weight: 600;
   color: var(--text-primary);
   margin-bottom: 0.5rem;
-  font-size: 0.9rem;
+  font-size: 0.875rem;
   text-transform: uppercase;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.05em;
+  font-family: var(--font-family-base);
 }
 
 .description {
@@ -40,5 +41,6 @@ defineProps<Props>()
   text-transform: none;
   letter-spacing: normal;
   margin-top: 0.25rem;
+  line-height: 1.4;
 }
 </style>

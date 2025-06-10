@@ -18,21 +18,28 @@
 }
 
 .title {
-  font-size: 2.5rem;
+  font-size: 2.75rem;
   font-weight: 700;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.75rem;
   color: var(--text-primary);
+  letter-spacing: -0.04em;
+  background: linear-gradient(135deg, var(--text-primary) 0%, var(--primary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 .subtitle {
-  font-size: 1.1rem;
+  font-size: 1.125rem;
+  font-weight: 400;
   color: var(--text-secondary);
   margin: 0;
+  letter-spacing: -0.01em;
 }
 
 @media (max-width: 768px) {
   .title {
-    font-size: 2rem;
+    font-size: 2.25rem;
   }
   
   .subtitle {
