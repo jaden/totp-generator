@@ -150,7 +150,7 @@ const handleCopy = async () => {
 
 .input[type="number"] {
   font-family: var(--font-family-mono);
-  font-feature-settings: 'tnum' 1;
+  font-feature-settings: 'tnum\' 1;
 }
 
 .progress-section {
