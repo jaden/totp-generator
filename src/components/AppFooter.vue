@@ -5,16 +5,16 @@
         <p class="footer-text">
           Built by 
           <a 
-            href="https://dan.hersam.com" 
+            href="https://github.com/yourusername" 
             target="_blank" 
             rel="noopener noreferrer"
             class="footer-link"
           >
-            Dan Hersam
+            Your Name
           </a>
           • Source on 
           <a 
-            href="https://github.com/jaden/totp-generator" 
+            href="https://github.com/yourusername/totp-generator" 
             target="_blank" 
             rel="noopener noreferrer"
             class="footer-link"

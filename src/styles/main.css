@@ -1,10 +1,10 @@
 /* CSS Custom Properties for theming */
 :root {
-  /* Light theme colors */
-  --primary: #3b82f6;
-  --primary-light: #60a5fa;
-  --primary-dark: #2563eb;
-  --primary-alpha: rgba(59, 130, 246, 0.1);
+  /* Light theme colors - Black accent */
+  --primary: #1f2937;
+  --primary-light: #374151;
+  --primary-dark: #111827;
+  --primary-alpha: rgba(31, 41, 55, 0.1);
   
   --surface: #ffffff;
   --surface-hover: #f8fafc;
@@ -36,12 +36,12 @@
   --font-family-mono: 'JetBrains Mono', 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', 'Consolas', monospace;
 }
 
-/* Dark theme colors */
+/* Dark theme colors - Black accent */
 [data-theme="dark"] {
-  --primary: #60a5fa;
-  --primary-light: #93c5fd;
-  --primary-dark: #3b82f6;
-  --primary-alpha: rgba(96, 165, 250, 0.1);
+  --primary: #d1d5db;
+  --primary-light: #f3f4f6;
+  --primary-dark: #9ca3af;
+  --primary-alpha: rgba(209, 213, 219, 0.1);
   
   --surface: #1e293b;
   --surface-hover: #334155;
