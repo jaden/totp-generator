@@ -38,10 +38,10 @@
 
 /* Dark theme colors - Black accent */
 [data-theme="dark"] {
-  --primary: #d1d5db;
-  --primary-light: #f3f4f6;
-  --primary-dark: #9ca3af;
-  --primary-alpha: rgba(209, 213, 219, 0.1);
+  --primary: #000000;
+  --primary-light: #1f2937;
+  --primary-dark: #000000;
+  --primary-alpha: rgba(0, 0, 0, 0.1);
   
   --surface: #1e293b;
   --surface-hover: #334155;
