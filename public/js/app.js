@@ -70,32 +70,29 @@ const app = Vue.createApp({
       this.token = truncateTo(this.totp.generate(), this.digits);
     },
 
-    getKeyFromUrl: function () {
-      const key = document.location.hash.replace(/[#\/]+/, '');
+    getQueryParameters: function () {
+      const params = new URLSearchParams(window.location.search);
 
-      if (key.length > 0) {
-        this.secret_key = key;
+      const key = params.get("key");
+      if (key != null) this.secret_key = key; // keeps spaces
+
+      const digits = params.get("digits");
+      if (digits != null) this.digits = Number(digits);
+
+      const period = params.get("period");
+      if (period != null) this.period = Number(period);
+
+      const algorithm = params.get("algorithm");
+      if (algorithm != null) this.algorithm = algorithm;
+    },
+
+    getKeyFromUrl: function () {
+      const raw = document.location.hash.replace(/^[#\/]+/, "");
+      if (raw.length > 0) {
+        // hash may use %20; keep spaces
+        this.secret_key = decodeURIComponent(raw);
       }
     },
-    getQueryParameters: function () {
-      const queryParams = parseURLSearch(window.location.search);
-
-      if (queryParams.key) {
-        this.secret_key = queryParams.key;
-      }
-
-      if (queryParams.digits) {
-        this.digits = queryParams.digits;
-      }
-
-      if (queryParams.period) {
-        this.period = queryParams.period;
-      }
-
-      if (queryParams.algorithm) {
-        this.algorithm = queryParams.algorithm;
-      }
-    }
   }
 });
 
